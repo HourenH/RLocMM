@@ -1,0 +1,15 @@
+*.log
+*.aux
+*.bbl
+*.fls
+*.f*
+*.DS_Store
+*.xml
+*.bcf
+*.blg
+*.out
+*.synctex.gz
+*.asv
+.Rhistory
+*.pdf
+figures/*
